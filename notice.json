@@ -30,6 +30,8 @@
       "id": "data_recording",
       "oneshot": true,
       "text": {
+        "cht": "本遊戲會基於開發目的收集玩家的遊玩紀錄。\n所收集的資料不會作為個人資料使用，僅會以無法識別個人身分的形式使用。",
+        "chn": "本游戏会出于开发目的收集玩家的游玩记录。\n收集的数据不会作为个人信息使用，仅会以无法识别个人身份的形式使用。",
         "kor": "저희 게임은 개발 목적으로 사용자의 플레이 기록을 수집합니다.\n데이터는 개인정보로 사용되지 않으며, 개인을 식별할 수 없는 형태로만 사용됩니다.",
         "eng": "Our game collects user play data for development purposes.\nData is not used as personal information and is only used in a form that cannot identify individuals.",
         "jpn": "私たちのゲームは開発のためにユーザーのプレイデータを収集します。\nデータは個人情報として使用されず、個人を特定できない形でのみ使用されます。"
@@ -41,6 +43,8 @@
       "id": "this_game_is_in_development",
       "oneshot": true,
       "text": {
+        "cht": "本遊戲目前正在開發中，\n正式版推出前可能還會有其他變動。",
+        "chn": "本游戏目前正在开发中，\n正式版推出前可能还会有其他变动。",
         "jpn": "このゲームは現在開発中なので、\n最終バージョンまで変化があり得ます。",
         "eng": "This game is currently under development.\nAdditional changes may take place before the final version.",
         "kor": "이 게임은 현재 개발 중에 있으며,\n최종버전까지 추가적인 변화가 있을 수 있습니다."
